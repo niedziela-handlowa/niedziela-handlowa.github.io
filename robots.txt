@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://niedziela-handlowa.github.io/sitemap.xml
+
